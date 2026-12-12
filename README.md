@@ -37,7 +37,7 @@
 
 ### Разбитые файлы (лимит GitHub 100 МБ)
 
-16 файлов превышают 100 МБ и разбиты на части `*.partNN` по 90 МБ.
+18 файлов превышают 100 МБ и разбиты на части `*.partNN` по 90 МБ.
 Склейка: `./join_split_files.sh` (из корня репозитория).
 
 | Файл | Оригинал, Б |
@@ -58,6 +58,8 @@
 | super/product/app/Biometric/Biometric.apk | 113 979 726 |
 | super/product/priv-app/MIUIGalleryGlobal/MIUIGalleryGlobal.apk | 108 831 029 |
 | super/product/app/Meet/Meet.apk | 106 890 702 |
+| super/product/priv-app/MIUIAICR/MIUIAICR.apk | 103 610 790 |
+| super/product/priv-app/MIUIMusicGlobal/MIUIMusicGlobal.apk | 102 096 166 |
 
 ## Образы (только локально, в git не входят)
 
