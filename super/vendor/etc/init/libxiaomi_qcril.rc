@@ -1,0 +1,2 @@
+on property:debug.modem.mcrash_history_chmod=777
+    chmod 777 /data/vendor/ramdump/mcrash_history
