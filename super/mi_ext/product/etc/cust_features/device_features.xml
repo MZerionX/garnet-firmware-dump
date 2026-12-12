@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<cust_features>
+    <cust_feature>
+        <bool name="thermal_new_scenario_enabled">false</bool>
+        <bool name="cust_feature_legacy_device_8475_7475">true</bool>
+        <bool name="8475_sar_only_one_sensor_check">true</bool>
+        <bool name="support_virtual_call">true</bool>
+        <bool name="wms_skipsync_wallpaperwindow">false</bool>
+        <integer name="config_wifi_sar_pattern">8</integer>
+        <bool name="wifi_tvendor_disable_mlo1">true</bool>
+        <bool name="thermal_iec_regions_enabled">false</bool>
+        <string-array name="miui_mtk_perf_boost_config">
+            <item>0x00400000</item>
+            <item>1000000</item>
+            <item>0x00400100</item>
+            <item>1000000</item>
+            <item>0x00c00000</item>
+            <item>39</item>
+        </string-array>
+        <bool name="input_scroller_optimization_normal_support">true</bool>
+    </cust_feature>
+</cust_features>
