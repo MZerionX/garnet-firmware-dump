@@ -1,0 +1,177 @@
+{
+  "geometry": {
+    "metadata_max_size": 65536,
+    "slots": 3,
+    "logical_block_size": 4096
+  },
+  "header": {
+    "major": 10,
+    "minor": 2,
+    "tables_size": 1104
+  },
+  "partitions": [
+    {
+      "name": "odm_a",
+      "attributes": 1,
+      "first_extent": 0,
+      "num_extents": 1,
+      "group": 1
+    },
+    {
+      "name": "odm_b",
+      "attributes": 1,
+      "first_extent": 1,
+      "num_extents": 0,
+      "group": 2
+    },
+    {
+      "name": "product_a",
+      "attributes": 1,
+      "first_extent": 1,
+      "num_extents": 1,
+      "group": 1
+    },
+    {
+      "name": "product_b",
+      "attributes": 1,
+      "first_extent": 2,
+      "num_extents": 0,
+      "group": 2
+    },
+    {
+      "name": "system_a",
+      "attributes": 1,
+      "first_extent": 2,
+      "num_extents": 1,
+      "group": 1
+    },
+    {
+      "name": "system_b",
+      "attributes": 1,
+      "first_extent": 3,
+      "num_extents": 0,
+      "group": 2
+    },
+    {
+      "name": "system_ext_a",
+      "attributes": 1,
+      "first_extent": 3,
+      "num_extents": 1,
+      "group": 1
+    },
+    {
+      "name": "system_ext_b",
+      "attributes": 1,
+      "first_extent": 4,
+      "num_extents": 0,
+      "group": 2
+    },
+    {
+      "name": "vendor_a",
+      "attributes": 1,
+      "first_extent": 4,
+      "num_extents": 1,
+      "group": 1
+    },
+    {
+      "name": "vendor_b",
+      "attributes": 1,
+      "first_extent": 5,
+      "num_extents": 0,
+      "group": 2
+    },
+    {
+      "name": "vendor_dlkm_a",
+      "attributes": 1,
+      "first_extent": 5,
+      "num_extents": 1,
+      "group": 1
+    },
+    {
+      "name": "vendor_dlkm_b",
+      "attributes": 1,
+      "first_extent": 6,
+      "num_extents": 0,
+      "group": 2
+    },
+    {
+      "name": "mi_ext_a",
+      "attributes": 1,
+      "first_extent": 6,
+      "num_extents": 1,
+      "group": 1
+    },
+    {
+      "name": "mi_ext_b",
+      "attributes": 1,
+      "first_extent": 7,
+      "num_extents": 0,
+      "group": 2
+    }
+  ],
+  "extents": [
+    {
+      "sectors": 62504,
+      "type": 0,
+      "data": 2048,
+      "source": 0
+    },
+    {
+      "sectors": 7088816,
+      "type": 0,
+      "data": 65536,
+      "source": 0
+    },
+    {
+      "sectors": 1784528,
+      "type": 0,
+      "data": 7155712,
+      "source": 0
+    },
+    {
+      "sectors": 1639320,
+      "type": 0,
+      "data": 8941568,
+      "source": 0
+    },
+    {
+      "sectors": 2765360,
+      "type": 0,
+      "data": 10582016,
+      "source": 0
+    },
+    {
+      "sectors": 68400,
+      "type": 0,
+      "data": 13348864,
+      "source": 0
+    },
+    {
+      "sectors": 1194448,
+      "type": 0,
+      "data": 13418496,
+      "source": 0
+    }
+  ],
+  "groups": [
+    {
+      "name": "default",
+      "flags": 0
+    },
+    {
+      "name": "qti_dynamic_partitions_a",
+      "flags": 1063256064
+    },
+    {
+      "name": "qti_dynamic_partitions_b",
+      "flags": 1063256064
+    }
+  ],
+  "block_devices": [
+    {
+      "first_sector": 2048,
+      "num_sectors": 1048576,
+      "name": "su"
+    }
+  ]
+}
